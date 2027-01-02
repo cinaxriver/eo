@@ -3,24 +3,24 @@
   cycles: 1
   deleted: 8
   inserted: 8
-  seconds: 23.065019959
+  seconds: 0.419054968
   version: 0.42.0
   what: judges-summary
-  when: 2027-01-01 19:28:28.224087051 Z
+  when: 2027-01-02 00:53:24.903449747 Z
 - _id: 1
-  _time: 2027-01-01 19:28:28.216413090 Z
+  _time: 2027-01-02 00:53:24.899363814 Z
+  _version: 0.10.1/0.42.0/
+  since: 2026-12-05 00:53:24.899482512 Z
+  what: quantity-of-deliverables
+  when: 2027-01-02 00:53:24.899461069 Z
+- _id: 2
+  _time: 2027-01-02 00:53:24.900435711 Z
+  _version: 0.10.1/0.42.0/
+  since: 2026-12-05 00:53:24.900525121 Z
+  what: quality-of-service
+  when: 2027-01-02 00:53:24.900505241 Z
+- _id: 3
+  _time: 2027-01-02 00:53:24.902829149 Z
   _version: 0.10.1/0.42.0/
   what: dimensions-of-terrain
-  when: 2027-01-01 19:28:28.216572138 Z
-- _id: 2
-  _time: 2027-01-01 19:28:28.218408746 Z
-  _version: 0.10.1/0.42.0/
-  since: 2026-12-04 19:28:28.218569910 Z
-  what: quality-of-service
-  when: 2027-01-01 19:28:28.218543542 Z
-- _id: 3
-  _time: 2027-01-01 19:28:28.222218209 Z
-  _version: 0.10.1/0.42.0/
-  since: 2026-12-04 19:28:28.222353919 Z
-  what: quantity-of-deliverables
-  when: 2027-01-01 19:28:28.222323464 Z
+  when: 2027-01-02 00:53:24.902886622 Z
