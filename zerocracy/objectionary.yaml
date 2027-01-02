@@ -2,25 +2,80 @@
 - added: 8
   cycles: 1
   deleted: 8
+  error: undefined method '[]' for nil
   inserted: 8
-  seconds: 0.419054968
+  seconds: 29.10446408
   version: 0.42.0
   what: judges-summary
-  when: 2027-01-02 00:53:24.903449747 Z
+  when: 2027-01-02 07:31:03.879421904 Z
 - _id: 1
-  _time: 2027-01-02 00:53:24.899363814 Z
+  _time: 2027-01-02 07:31:02.739788925 Z
   _version: 0.10.1/0.42.0/
-  since: 2026-12-05 00:53:24.899482512 Z
-  what: quantity-of-deliverables
-  when: 2027-01-02 00:53:24.899461069 Z
+  commit: c14285ac72c5715e280a77c926bb9a828edeacfd
+  default_branch: master
+  details: 'A new Git push #57736070860 has arrived to objectionary/proof, made by
+    @yegor256 (default branch is ''master''), not associated with any pull request.'
+  event_id: 32098945093
+  event_type: PushEvent
+  push_id: 57736070860
+  ref: refs/heads/master
+  repository: 731516758
+  to_master: 1
+  what: git-was-pushed
+  when: 2026-12-31 10:44:56.000000000 Z
+  where: github
+  who: 526301
 - _id: 2
-  _time: 2027-01-02 00:53:24.900435711 Z
+  _time: 2027-01-02 07:31:03.245976893 Z
   _version: 0.10.1/0.42.0/
-  since: 2026-12-05 00:53:24.900525121 Z
-  what: quality-of-service
-  when: 2027-01-02 00:53:24.900505241 Z
+  commit: 4b830e562753aebc6dc601f42e155f5f3e13f070
+  default_branch: master
+  details: 'A new Git push #55650105146 has arrived to objectionary/proof, made by
+    @yegor256 (default branch is ''master''), not associated with any pull request.'
+  event_id: 30872463446
+  event_type: PushEvent
+  push_id: 55650105146
+  ref: refs/heads/master
+  repository: 731516758
+  to_master: 1
+  what: git-was-pushed
+  when: 2026-12-20 18:03:35.000000000 Z
+  where: github
+  who: 526301
 - _id: 3
-  _time: 2027-01-02 00:53:24.902829149 Z
+  _time: 2027-01-02 07:31:03.842292560 Z
+  _version: 0.10.1/0.42.0/
+  details: The issue objectionary/proof#94 has been closed by @yegor256.
+  event_id: 23626556889
+  event_type: IssuesEvent
+  issue: 94
+  repository: 731516758
+  what: issue-was-closed
+  when: 2026-12-16 01:45:57.000000000 Z
+  where: github
+  who: 526301
+- _id: 4
+  _time: 2027-01-02 07:31:03.859398789 Z
   _version: 0.10.1/0.42.0/
   what: dimensions-of-terrain
-  when: 2027-01-02 00:53:24.902886622 Z
+  when: 2027-01-02 07:31:03.859485840 Z
+- _id: 5
+  _time: 2027-01-02 07:31:03.861942862 Z
+  _version: 0.10.1/0.42.0/
+  since: 2026-12-05 07:31:03.862037986 Z
+  what: quality-of-service
+  when: 2027-01-02 07:31:03.862022102 Z
+- _id: 6
+  _time: 2027-01-02 07:31:03.865363389 Z
+  _version: 0.10.1/0.42.0/
+  since: 2026-12-05 07:31:03.865465923 Z
+  what: quantity-of-deliverables
+  when: 2027-01-02 07:31:03.865449098 Z
+- _id: 7
+  _time: 2027-01-02 07:31:03.876673523 Z
+  _version: 0.10.1/0.42.0/
+  name: yegor256
+  what: who-has-name
+  when: 2027-01-02 07:31:03.876813825 Z
+  where: github
+  who: 526301

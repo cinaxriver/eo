@@ -1,36 +1,97 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<fb version="0.9.6" size="790">
+<fb version="0.9.6" size="2314">
   <f>
     <added t="I">8</added>
     <cycles t="I">1</cycles>
     <deleted t="I">8</deleted>
+    <error t="S">undefined method '[]' for nil</error>
     <inserted t="I">8</inserted>
-    <seconds t="F">0.419054968</seconds>
+    <seconds t="F">29.10446408</seconds>
     <version t="S">0.42.0</version>
     <what t="S">judges-summary</what>
-    <when t="T">2027-01-02T00:53:24Z</when>
+    <when t="T">2027-01-02T07:31:03Z</when>
   </f>
   <f>
     <_id t="I">1</_id>
-    <_time t="T">2027-01-02T00:53:24Z</_time>
+    <_time t="T">2027-01-02T07:31:02Z</_time>
     <_version t="S">0.10.1/0.42.0/</_version>
-    <since t="T">2026-12-05T00:53:24Z</since>
-    <what t="S">quantity-of-deliverables</what>
-    <when t="T">2027-01-02T00:53:24Z</when>
+    <commit t="S">c14285ac72c5715e280a77c926bb9a828edeacfd</commit>
+    <default_branch t="S">master</default_branch>
+    <details t="S">A new Git push #57736070860 has arrived to objectionary/proof, made by @yegor256 (default branch is 'master'), not associated with any pull request.</details>
+    <event_id t="I">32098945093</event_id>
+    <event_type t="S">PushEvent</event_type>
+    <push_id t="I">57736070860</push_id>
+    <ref t="S">refs/heads/master</ref>
+    <repository t="I">731516758</repository>
+    <to_master t="I">1</to_master>
+    <what t="S">git-was-pushed</what>
+    <when t="T">2026-12-31T10:44:56Z</when>
+    <where t="S">github</where>
+    <who t="I">526301</who>
   </f>
   <f>
     <_id t="I">2</_id>
-    <_time t="T">2027-01-02T00:53:24Z</_time>
+    <_time t="T">2027-01-02T07:31:03Z</_time>
     <_version t="S">0.10.1/0.42.0/</_version>
-    <since t="T">2026-12-05T00:53:24Z</since>
-    <what t="S">quality-of-service</what>
-    <when t="T">2027-01-02T00:53:24Z</when>
+    <commit t="S">4b830e562753aebc6dc601f42e155f5f3e13f070</commit>
+    <default_branch t="S">master</default_branch>
+    <details t="S">A new Git push #55650105146 has arrived to objectionary/proof, made by @yegor256 (default branch is 'master'), not associated with any pull request.</details>
+    <event_id t="I">30872463446</event_id>
+    <event_type t="S">PushEvent</event_type>
+    <push_id t="I">55650105146</push_id>
+    <ref t="S">refs/heads/master</ref>
+    <repository t="I">731516758</repository>
+    <to_master t="I">1</to_master>
+    <what t="S">git-was-pushed</what>
+    <when t="T">2026-12-20T18:03:35Z</when>
+    <where t="S">github</where>
+    <who t="I">526301</who>
   </f>
   <f>
     <_id t="I">3</_id>
-    <_time t="T">2027-01-02T00:53:24Z</_time>
+    <_time t="T">2027-01-02T07:31:03Z</_time>
+    <_version t="S">0.10.1/0.42.0/</_version>
+    <details t="S">The issue objectionary/proof#94 has been closed by @yegor256.</details>
+    <event_id t="I">23626556889</event_id>
+    <event_type t="S">IssuesEvent</event_type>
+    <issue t="I">94</issue>
+    <repository t="I">731516758</repository>
+    <what t="S">issue-was-closed</what>
+    <when t="T">2026-12-16T01:45:57Z</when>
+    <where t="S">github</where>
+    <who t="I">526301</who>
+  </f>
+  <f>
+    <_id t="I">4</_id>
+    <_time t="T">2027-01-02T07:31:03Z</_time>
     <_version t="S">0.10.1/0.42.0/</_version>
     <what t="S">dimensions-of-terrain</what>
-    <when t="T">2027-01-02T00:53:24Z</when>
+    <when t="T">2027-01-02T07:31:03Z</when>
+  </f>
+  <f>
+    <_id t="I">5</_id>
+    <_time t="T">2027-01-02T07:31:03Z</_time>
+    <_version t="S">0.10.1/0.42.0/</_version>
+    <since t="T">2026-12-05T07:31:03Z</since>
+    <what t="S">quality-of-service</what>
+    <when t="T">2027-01-02T07:31:03Z</when>
+  </f>
+  <f>
+    <_id t="I">6</_id>
+    <_time t="T">2027-01-02T07:31:03Z</_time>
+    <_version t="S">0.10.1/0.42.0/</_version>
+    <since t="T">2026-12-05T07:31:03Z</since>
+    <what t="S">quantity-of-deliverables</what>
+    <when t="T">2027-01-02T07:31:03Z</when>
+  </f>
+  <f>
+    <_id t="I">7</_id>
+    <_time t="T">2027-01-02T07:31:03Z</_time>
+    <_version t="S">0.10.1/0.42.0/</_version>
+    <name t="S">yegor256</name>
+    <what t="S">who-has-name</what>
+    <when t="T">2027-01-02T07:31:03Z</when>
+    <where t="S">github</where>
+    <who t="I">526301</who>
   </f>
 </fb>
